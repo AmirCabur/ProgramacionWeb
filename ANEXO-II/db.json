@@ -1,0 +1,35 @@
+{
+  "tareas": [
+    {
+      "id": "1",
+      "texto": "Estudiar fetch",
+      "hecha": false
+    },
+    {
+      "id": "2",
+      "texto": "Comprar yerba",
+      "hecha": true
+    },
+    {
+      "texto": "Aprender Fetching Data",
+      "hecha": false,
+      "id": "OGgbp9o39c8"
+    },
+    {
+      "texto": "Aprender Fetching Data",
+      "hecha": false,
+      "id": "InVEwje5CQA"
+    },
+    {
+      "texto": "Aprender Fetching Data",
+      "hecha": false,
+      "id": "7nxSFRggZTU"
+    },
+    {
+      "texto": "Aprender Fetching Data",
+      "hecha": false,
+      "id": "XyfZ8cFtQm8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
