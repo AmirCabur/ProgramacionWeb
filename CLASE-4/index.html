@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El carrito de Julio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Panaderia</h1>
+        <p>Pedidos online</p>
+    </header>
+
+    <main>
+        <form class="formulario-pedido">
+            <h2>Tu pedido</h2>
+
+            <section class="seccion">
+                <h3>Tus datos</h3>
+
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Telefono</label>
+                    <input type="text" id="telefono" name="telefono">
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h3>Modalidad</h3>
+
+                <div class="opciones-grupo">
+                    <div class="opcion-inline">
+                        <input type="radio" id="retiro" name="entrega" value="retiro" required>
+                        <label for="retiro">Retiro en local</label>
+                    </div>
+
+                    <div class="opcion-inline">
+                        <input type="radio" id="envio" name="entrega" value="envio">
+                        <label for="envio">Envio a domicilio</label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h3>Pancito recien hecho</h3>
+
+                <div class="campo">
+                    <label for="pan">Elegi el que es para vos</label>
+                    <select id="pan" name="pan" required>
+                        <option value="">Figazzitas</option>
+                        <option value="campo">Pan Blanco</option>
+                        <option value="baguette">Baguette</option>
+                        <option value="integral">Pan integral con semillas</option>
+                        <option value="brioche">Pan brioche</option>
+                        <option value="brioche">Pan sin tacc (un asco)</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h3>Potpurri de delicias</h3>
+
+                <div class="opciones-grupo">
+                    <div class="opcion-inline">
+                        <input type="checkbox" id="medialunas_manteca" name="extra_medialunas_manteca" value="medialunas_manteca">
+                        <label for="medialunas_manteca">Medialunas de manteca</label>
+                    </div>
+
+                    <div class="opcion-inline">
+                        <input type="checkbox" id="medialunas_grasa" name="extra_medialunas_grasa" value="medialunas_grasa">
+                        <label for="medialunas_grasa">Medialunas de grasa</label>
+                    </div>
+
+                    <div class="opcion-inline">
+                        <input type="checkbox" id="vigilantes" name="extra_vigilantes" value="vigilantes">
+                        <label for="vigilantes">Vigilantes con pastelera</label>
+                    </div>
+
+                    <div class="opcion-inline">
+                        <input type="checkbox" id="libritos" name="extra_libritos" value="libritos">
+                        <label for="libritos">Libritos de grasa</label>
+                    </div>
+
+                    <div class="opcion-inline">
+                        <input type="checkbox" id="chipa" name="extra_chipa" value="chipa">
+                        <label for="chipa">Chipa</label>
+                    </div>
+                    <div class="opcion-inline">
+                        <input type="checkbox" id="cremona" name="extra_cremona" value="cremona">
+                        <label for="cremona">Cremona</label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h3>Cantidad</h3>
+
+                <div class="campo">
+                    <label for="cantidad">Cantidades</label>
+                    <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1" required>
+                </div>
+            </section>
+
+            <section class="seccion">
+                            <h3>Cantidad</h3>
+
+                            <div class="campo">
+                                <label for="cantidad">Cuanto llevamo?</label>
+                                <input
+                                    type="number"
+                                    id="cantidad"
+                                    name="cantidad"
+                                    min="1"
+                                    max="20"
+                                    value="1"
+                                    required
+                                    oninvalid="if (this.validity.rangeOverflow) { this.setCustomValidity('No tengo tanto papi baja un cambio'); }"
+                                    oninput="this.setCustomValidity('')"
+                                >
+                            </div>
+                        </section>
+
+            <button type="submit">Hacer pedido</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>El carrito de Julio — Buenos Aires, Chascomus</p>
+    </footer>
+</body>
+</html>
