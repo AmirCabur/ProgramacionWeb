@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria y Parripollo Amir — Turnos Online y delivery!!!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Veterinaria y parripollo Amir</h1>
+        <p>Reserva de un turno para tu mascota</p>
+    </header>
+
+    <main>
+        <form>
+            <section>
+                <h3>Tus datos</h3>
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefono">Telefono</label>
+                <input type="text" id="telefono" name="telefono">
+            </section>
+
+            <section>
+                <h3>Datos de tu mascota</h3>
+
+                <label for="mascota">Nombre de la mascota</label>
+                <input type="text" id="mascota" name="mascota" required>
+
+                <label for="especie">Animal</label>
+                <select id="especie" name="especie" required>
+                    <option value=""> Elegi un animal </option>
+                    <option value="perro">Perro</option>
+                    <option value="gato">Gato</option>
+                    <option value="ave">Ave</option>
+                    <option value="conejo">Conejo</option>
+                    <option value="therian">Therian</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <label for="peso">Peso aproximado (kg)</label>
+                <input type="number" id="peso" name="peso" min="0" step="0.1">
+            </section>
+
+            <section>
+                <h3>Motivo de la consulta</h3>
+
+                <div class="opcion-radio">
+                    <input type="radio" id="control" name="motivo" value="control" required>
+                    <label for="control">Control de rutina</label>
+                </div>
+
+                <div class="opcion-radio">
+                    <input type="radio" id="vacuna" name="motivo" value="vacuna">
+                    <label for="vacuna">Vacunacion</label>
+                </div>
+
+                <div class="opcion-radio">
+                    <input type="radio" id="enfermedad" name="motivo" value="enfermedad">
+                    <label for="enfermedad">Enfermedad o sintoma</label>
+                </div>
+
+                <div class="opcion-radio">
+                    <input type="radio" id="otro" name="motivo" value="otro">
+                    <label for="otro">Otro</label>
+                </div>
+            </section>
+
+            <section>
+                <h3>Dia preferido</h3>
+
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="lunes" name="dia_lunes" value="lunes">
+                    <label for="lunes">Lunes</label>
+                </div>
+
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="miercoles" name="dia_miercoles" value="miercoles">
+                    <label for="miercoles">Miercoles</label>
+                </div>
+
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="viernes" name="dia_viernes" value="viernes">
+                    <label for="viernes">Viernes</label>
+                </div>
+
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="sabado" name="dia_sabado" value="sabado">
+                    <label for="sabado">Sabado</label>
+                </div>
+            </section>
+
+            <section>
+                <h3>Turno preferido</h3>
+
+                <label for="horario">Franja horaria</label>
+                <select id="horario" name="horario" required>
+                    <option value=""> Elegi un horario </option>
+                    <option value="manana">Mañana (9 a 13hs)</option>
+                    <option value="tarde">Tarde (14 a 18hs)</option>
+                </select>
+            </section>
+
+            <section>
+                <h3>Informacion adicional</h3>
+
+                <label for="comentarios">¿Algo mas que tengamos que saber sobre el pichon?</label>
+                <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+            </section>
+
+            <p id="mensaje"></p>
+            <button type="submit">Solicitar turno</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Veterinaria y Parripollo Amir — Tero violado</p>
+    </footer>
+</body>
+</html>
