@@ -106,27 +106,16 @@
                 <h3>Cantidad</h3>
 
                 <div class="campo">
-                    <label for="cantidad">Cantidades</label>
+                    <label for="cantidad">Cantidad de pancitos</label>
                     <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1" required>
                 </div>
             </section>
 
             <section class="seccion">
-                            <h3>Cantidad</h3>
-
+                            <h3>Comentarios</h3>
                             <div class="campo">
-                                <label for="cantidad">Cuanto llevamo?</label>
-                                <input
-                                    type="number"
-                                    id="cantidad"
-                                    name="cantidad"
-                                    min="1"
-                                    max="20"
-                                    value="1"
-                                    required
-                                    oninvalid="if (this.validity.rangeOverflow) { this.setCustomValidity('No tengo tanto papi baja un cambio'); }"
-                                    oninput="this.setCustomValidity('')"
-                                >
+                                <label for="comentarios">Algo mas?</label>
+                                <textarea id="comentarios" name="comentarios" rows="4"></textarea>
                             </div>
                         </section>
 
