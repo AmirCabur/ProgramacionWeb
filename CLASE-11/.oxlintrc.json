@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "oxc"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }]
+  },
+  "overrides": [
+    {
+      "files": ["src/components/ContadorRenders.jsx"],
+      "rules": {
+        "react/refs": "off"
+      }
+    },
+    {
+      "files": ["ANEXO-II/script.js"],
+      "rules": {
+        "no-unused-vars": "off"
+      }
+    }
+  ]
+}
